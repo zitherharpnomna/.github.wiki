@@ -1,5 +1,3 @@
-# Nomna Translate
-
 ## 1. Giới thiệu
 
 ### 1.1 Mục đích
